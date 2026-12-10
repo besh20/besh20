@@ -64,7 +64,7 @@
     "bio": "Hi, I am @besh20, a developer building web applications, developer tools and open source projects. I care about clean architecture, calm interface design and reliable software.",
     "ctaLine": "Explore my tech stack and animated profile banner below.",
     "statsTableTitle": "Profile activity summary",
-    "align": "center",
+    "align": "left",
     "imageWidth": 760,
     "useOutputBranchUrl": false,
     "includeMarkers": true,
@@ -78,9 +78,11 @@
         "title": "Languages and frontend",
         "badgeIds": [
           "cpp",
+          "python",
           "typescript",
           "javascript",
           "react",
+          "vue",
           "nextjs",
           "tailwindcss",
           "css",
@@ -93,7 +95,6 @@
         "title": "Backend and databases",
         "badgeIds": [
           "nodejs",
-          "python",
           "postgresql",
           "django"
         ]
@@ -106,9 +107,47 @@
           "git",
           "githubactions",
           "linux",
-          "figma",
-          "skill-rest-api"
+          "figma"
         ]
+      },
+      {
+        "id": "card-1796887718682",
+        "title": "AI and Data",
+        "badgeIds": [
+          "numpy",
+          "pandas",
+          "scikitlearn",
+          "pytorch",
+          "keras",
+          "opencv",
+          "tensorflow",
+          "langchain"
+        ],
+        "visible": true
+      },
+      {
+        "id": "card-1796887816882",
+        "title": "Testing & Tools",
+        "badgeIds": [
+          "postman",
+          "swagger",
+          "markdown",
+          "npm",
+          "vscode",
+          "notion",
+          "huggingface"
+        ],
+        "visible": true
+      },
+      {
+        "id": "card-1796887896665",
+        "title": "Skills",
+        "badgeIds": [
+          "skill-system-design",
+          "skill-rest-api",
+          "skill-prompt-eng"
+        ],
+        "visible": true
       }
     ],
     "savedOrganizedCards": null,
