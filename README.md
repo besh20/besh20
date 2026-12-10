@@ -1,4 +1,4 @@
-### besh20, System Integration Officer | AI/ML Integration | Product Developer
+### System Integration Officer | AI/ML Integration | Product Developer
 
 **WSO2, Systems architecture, AI Solutions, Open source, Interface design**
 
