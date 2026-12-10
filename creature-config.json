@@ -1,0 +1,273 @@
+{
+  "creature": "tulkun",
+  "view": "side",
+  "windowMode": "annual",
+  "colorMode": "canonical",
+  "colors": {
+    "primary": "#2C4156",
+    "accent": "#C86D3B",
+    "energy": "#9CE2F8",
+    "frame": "#141E2B",
+    "background": "transparent"
+  },
+  "backgroundMode": "transparent",
+  "waterMode": "water",
+  "languageCount": 3,
+  "animationSpeed": 1,
+  "showHud": true,
+  "customTitle": "",
+  "hudFontSize": 14,
+  "hudFontFamily": "pixel",
+  "hudFontWeight": "bold",
+  "hudFontColor": "#D8F3FF",
+  "hudAlign": "left",
+  "commits": 116,
+  "username": "besh20",
+  "languages": [
+    {
+      "name": "HTML",
+      "color": "#E34C26",
+      "share": 48
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "share": 34
+    },
+    {
+      "name": "C++",
+      "color": "#F34B7D",
+      "share": 11
+    },
+    {
+      "name": "JavaScript",
+      "color": "#F1E05A",
+      "share": 3
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "share": 3
+    }
+  ],
+  "readme": {
+    "templateId": "cyber-guardian",
+    "profileTextMode": "advanced",
+    "advancedProfileMarkdown": "### besh20, System Integration Officer | AI/ML Integration | Product Developer\n\n**WSO2, Systems architecture, AI Solutions, Open source, Interface design**\n\nHi, I am @besh20, a **System Integration Officer** in banking, specializing in **WSO2**. I also work on **Product-led AI Integration** – embedding AI into products to solve specific, high-impact user pain points.\n\nExplore my tech stack and animated profile banner below.",
+    "headline": "besh20, Software developer",
+    "subtitleTags": [
+      "Full-stack engineering",
+      "Systems architecture",
+      "Open source",
+      "Interface design"
+    ],
+    "bio": "Hi, I am @besh20, a developer building web applications, developer tools and open source projects. I care about clean architecture, calm interface design and reliable software.",
+    "ctaLine": "Explore my tech stack and animated profile banner below.",
+    "statsTableTitle": "Profile activity summary",
+    "align": "center",
+    "imageWidth": 760,
+    "useOutputBranchUrl": false,
+    "includeMarkers": true,
+    "includeShareCard": false,
+    "includeStatsTable": true,
+    "customSectionTitle": "",
+    "customFooterMarkdown": "",
+    "stackCards": [
+      {
+        "id": "card-frontend",
+        "title": "Languages and frontend",
+        "badgeIds": [
+          "cpp",
+          "typescript",
+          "javascript",
+          "react",
+          "nextjs",
+          "tailwindcss",
+          "css",
+          "html5",
+          "mui"
+        ]
+      },
+      {
+        "id": "card-backend",
+        "title": "Backend and databases",
+        "badgeIds": [
+          "nodejs",
+          "python",
+          "postgresql",
+          "django"
+        ]
+      },
+      {
+        "id": "card-devops",
+        "title": "Cloud, DevOps and design",
+        "badgeIds": [
+          "docker",
+          "git",
+          "githubactions",
+          "linux",
+          "figma",
+          "skill-rest-api"
+        ]
+      }
+    ],
+    "savedOrganizedCards": null,
+    "customBadges": [],
+    "actionLinks": [
+      {
+        "id": "github",
+        "label": "GITHUB",
+        "valueText": "@besh20",
+        "url": "https://github.com/besh20",
+        "color": "181717",
+        "logo": "github",
+        "enabled": true
+      },
+      {
+        "id": "link-1796886113557-5hjx",
+        "label": "EMAIL",
+        "valueText": "CONTACT ME",
+        "url": "mailto:samuelbeshir23@gmail.com",
+        "color": "EA4335",
+        "logo": "gmail",
+        "enabled": true
+      }
+    ],
+    "rawOverride": null,
+    "bannerSource": "creature",
+    "customBannerImagePath": null,
+    "customBannerAlt": "Profile banner",
+    "customBannerAlign": "center",
+    "customBannerWidth": 760,
+    "showLinksRow": true,
+    "showCreatureBanner": true,
+    "terminalCard": {
+      "enabled": true,
+      "mediaSide": "left",
+      "mediaSource": "image",
+      "imageStyle": "ascii",
+      "imageDataUrl": null,
+      "imageSourceDataUrl": null,
+      "imageWidth": 269,
+      "imageRadius": 4,
+      "asciiColorMode": "tinted",
+      "creatureRotation": 0,
+      "creatureFlipX": false,
+      "creatureFlipY": false,
+      "headerText": "{{USERNAME}}@github",
+      "fontFamily": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "fontSize": 12.5,
+      "fontWeight": 400,
+      "lineHeight": 16,
+      "cardRadius": 6,
+      "darkColors": {
+        "bg": "#0D1117",
+        "header": "#58A6FF",
+        "key": "#F778BA",
+        "value": "#E6EDF3",
+        "dots": "#30363D",
+        "border": "#21262D"
+      },
+      "lightColors": {
+        "bg": "#FFFFFF",
+        "header": "#0969DA",
+        "key": "#B4009E",
+        "value": "#24292F",
+        "dots": "#AFB8C1",
+        "border": "#D0D7DE"
+      },
+      "rows": [
+        {
+          "id": "r-os",
+          "kind": "kv",
+          "key": "OS",
+          "value": "Linux, macOS, Windows"
+        },
+        {
+          "id": "r-uptime",
+          "kind": "kv",
+          "key": "Uptime",
+          "value": "Building on GitHub"
+        },
+        {
+          "id": "r-role",
+          "kind": "kv",
+          "key": "Kernel",
+          "value": "System Integration | AI Solution"
+        },
+        {
+          "id": "r-host",
+          "kind": "kv",
+          "key": "Host",
+          "value": "{{COMPANY}}"
+        },
+        {
+          "id": "r-loc",
+          "kind": "kv",
+          "key": "Region",
+          "value": "{{LOCATION}}"
+        },
+        {
+          "id": "r-ide",
+          "kind": "kv",
+          "key": "IDE",
+          "value": "VS Code, Terminal"
+        },
+        {
+          "id": "r-sp1",
+          "kind": "spacer"
+        },
+        {
+          "id": "r-lang",
+          "kind": "kv",
+          "key": "Languages",
+          "value": "Python, Javascript, Jupyter notebook"
+        },
+        {
+          "id": "r-real",
+          "kind": "kv",
+          "key": "Languages.Real",
+          "value": "English"
+        },
+        {
+          "id": "r-sp2",
+          "kind": "spacer"
+        },
+        {
+          "id": "r-sec-contact",
+          "kind": "section",
+          "title": "Contact"
+        },
+        {
+          "id": "r-email",
+          "kind": "kv",
+          "key": "Email",
+          "value": "samuelbeshir23@gmail.com"
+        },
+        {
+          "id": "r-web",
+          "kind": "kv",
+          "key": "Website",
+          "value": "https://1136portfolio.vercel.app"
+        },
+        {
+          "id": "r-sp3",
+          "kind": "spacer"
+        },
+        {
+          "id": "r-sec-stats",
+          "kind": "section",
+          "title": "GitHub Stats"
+        },
+        {
+          "id": "r-pair-2",
+          "kind": "pair",
+          "leftKey": "Commits",
+          "leftValue": "{{COMMITS}}",
+          "rightKey": "",
+          "rightValue": ""
+        }
+      ]
+    }
+  }
+}
