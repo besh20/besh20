@@ -2,7 +2,7 @@
 
 **WSO2, Systems architecture, AI Solutions, Open source, Interface design**
 
-Hi, I am @besh20, a **System Integration Officer** in banking, specializing in **WSO2**. I also work on **Product-led AI Integration** – embedding AI into products to solve specific, high-impact user pain points.
+Hi, I am Samuel, a **System Integration Officer** in banking, specializing in **WSO2**. I also work on **Product-led AI Integration** – embedding AI into products to solve specific, high-impact user pain points.
 
 Explore my tech stack and animated profile banner below.
 
